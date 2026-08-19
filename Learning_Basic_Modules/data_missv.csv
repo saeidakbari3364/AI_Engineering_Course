@@ -1,0 +1,16 @@
+,employee_id,age,salary,experience,city,gender,department,temperature,score
+0,101,25.0,25,1.0,Tehran,Male,IT,20.0,85.0
+1,102,28.0,28,3.0,Tehran,Female,HR,,78.0
+2,103,31.0,30,5.0,Shiraz,Male,IT,24.0,
+3,104,,32,,,Female,Sales,,92.0
+4,105,35.0,35,8.0,Tehran,,IT,28.0,88.0
+5,106,29.0,29,4.0,Shiraz,Male,HR,30.0,
+6,107,42.0,31,15.0,Tehran,Male,IT,,75.0
+7,108,33.0,33,7.0,Isfahan,Female,Sales,34.0,95.0
+8,109,,36,,,Male,HR,36.0,82.0
+9,110,38.0,38,10.0,Tehran,Female,IT,,
+10,111,27.0,27,2.0,Shiraz,Male,Sales,40.0,89.0
+11,112,45.0,40,18.0,Tehran,,IT,42.0,73.0
+12,113,32.0,34,6.0,Tehran,Male,HR,,91.0
+13,114,30.0,35,5.0,Isfahan,Female,Sales,46.0,
+14,115,36.0,300,9.0,,Male,IT,48.0,86.0

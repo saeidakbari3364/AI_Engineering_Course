@@ -1,2 +1,4 @@
 mlenv/
 .env
+_pycache_/
+.vscode/

@@ -1,8 +1,21 @@
 from fastapi import FastAPI
 from fastapi import Query
 from typing import Annotated
+from pydantic import BaseModel, Field
 
 app = FastAPI(title="CMAPPS RUL API")
+
+
+class EchoRequest(BaseModel):
+    message: str = Field(min_length=1, max_length=100)
+
+@app.get('/health')
+def health():
+    return {'status': 'ok'}
+
+@app.post("/echo")
+def echo(request: EchoRequest) -> dict[str, str]:
+    return {'message': request.message}
 
 
 @app.get("/")
@@ -23,4 +36,3 @@ def machine_search(limit: Annotated[int, Query(ge=0, le=100)] = 20,
 @app.get("/machines/{machine_id}")
 def get_machine(machine_id: int):
     return {'machine_id': machine_id}
-

@@ -9,9 +9,11 @@ app = FastAPI(title="CMAPPS RUL API")
 class EchoRequest(BaseModel):
     message: str = Field(min_length=1, max_length=100)
 
+
 @app.get('/health')
 def health():
     return {'status': 'ok'}
+
 
 @app.post("/echo")
 def echo(request: EchoRequest) -> dict[str, str]:
@@ -22,15 +24,15 @@ def echo(request: EchoRequest) -> dict[str, str]:
 def health():
     return {'status': 'ok'}
 
-# Path Parameter
 
+# Query Parameter
 
 @app.get("/search")
 def machine_search(limit: Annotated[int, Query(ge=0, le=100)] = 20,
                    offset: Annotated[int, Query(ge=0)] = 0):
     return {'limit': limit, 'offset': offset}
 
-# Query Parameter
+# Path Parameter
 
 
 @app.get("/machines/{machine_id}")

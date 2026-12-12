@@ -19,3 +19,8 @@ def sample_dataset():
 def client() -> Iterator[TestClient]:
     with TestClient(app)as testclient:
         yield testclient
+
+@fixture
+def db_connection():
+    print("Connect to Test DataBase")
+    return "Test DB"

@@ -1,5 +1,6 @@
 from pytest import fixture
 
+
 def test_sample_numbers_lenght(sample_numbers:list[int]):
     assert len(sample_numbers)==3
 

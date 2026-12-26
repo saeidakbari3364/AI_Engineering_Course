@@ -1,0 +1,21 @@
+[build-system]
+build-backend = 'setuptools.build-meta'
+requires = ['setuptools >= 80.0', 'wheel >= 0.47']
+
+[project]
+name = 'CMAPSS RUL'
+version = '0.1.1'
+requires-python = '>=3.12'
+dependencies = ['fasapi[standard]<=0.162,<1']
+description = 'Predictive maintenaance NASA CMAPS RUL Machines'
+authors = [
+    { name = "saeid", email = "saeid@gmail.com" }
+]
+readme = "README.md"
+[project.url]
+Homepage = 'https://saeid.ir'
+Documentation = 'https://binarysolution.ir'
+
+[tool.fastapi]
+entrypoint = 'sdlc.app.main:app'
+ 
